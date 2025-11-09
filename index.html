@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Akanksha Singh — Portfolio</title>
+  <meta name="description" content="Portfolio of Akanksha Singh, fresher MCA student skilled in Data Analysis, Web Development and Business Analytics." />
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      --radius:12px;
+      --max-width:1100px;
+      --gap:24px;
+      --ff:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:var(--ff);background:linear-gradient(180deg,#071021 0%,var(--bg) 100%);color:#e6eef6;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:48px 20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:36px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{padding:8px 12px;border-radius:10px;color:var(--muted);font-size:15px}
+    nav a:hover{color:white;background:var(--glass)}
+    .cta{background:linear-gradient(90deg,var(--accent),#06b6d4);padding:10px 14px;border-radius:10px;color:white;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-bottom:48px}
+    .intro h1{font-size:36px;margin:0 0 8px;line-height:1.05}
+    .intro p{margin:0 0 18px;color:var(--muted);font-size:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:var(--glass);padding:8px 10px;border-radius:10px;font-size:14px;color:var(--muted)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:18px}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .project{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;transition:transform .28s ease, box-shadow .28s ease;box-shadow:0 4px 14px rgba(2,6,23,0.6)}
+    .project:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(2,6,23,0.7)}
+    .project h3{margin:0 0 8px}
+    .proj-tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:13px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    .about{display:flex;gap:24px;align-items:center}
+    .avatar{width:180px;height:180px;border-radius:18px;background:linear-gradient(135deg,#0b1220, #071021);display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:700;color:var(--muted)}
+    .resume-btn{display:inline-block;padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:10px;color:#e6eef6}
+    textarea{grid-column:1/-1;min-height:120px;resize:vertical}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#06b6d4);padding:12px 16px;border-radius:12px;border:none;color:white;font-weight:600}
+
+    footer{margin-top:48px;padding:18px 0;color:var(--muted);text-align:center}
+
+    @media (max-width:1000px){.hero{grid-template-columns:1fr 320px}.projects-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:760px){header{flex-direction:column;align-items:flex-start}.hero{grid-template-columns:1fr;}.projects-grid{grid-template-columns:1fr}.about{flex-direction:column;align-items:flex-start}form{grid-template-columns:1fr}nav{display:none}}
+
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease}
+    .reveal.visible{opacity:1;transform:none}
+    .muted{color:var(--muted)}
+    .center{display:flex;align-items:center;justify-content:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+          <div style="font-weight:700">Akanksha Singh</div>
+          <div class="muted" style="font-size:13px">MCA Fresher • Frontend Developer • Data Analyst</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Hire Me</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro card reveal">
+          <h1>Hi, I'm <span style="color:var(--accent)">Akanksha Singh</span></h1>
+          <p>A passionate MCA fresher with strong skills in Web Development, Data Analysis, and Business Intelligence tools like Power BI and Tableau. I love turning data into stories and code into real-world solutions.</p>
+          <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">React</div>
+            <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Power BI</div>
+            <div class="skill">Tableau</div>
+          </div>
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+            <a class="resume-btn" href="#resume">View Resume</a>
+            <a class="resume-btn" href="mailto:office.singh02@gmail.com">office.singh02@gmail.com</a>
+          </div>
+        </div>
+
+        <aside class="card center reveal">
+          <div style="text-align:center">
+            <div style="font-size:14px;color:var(--muted);margin-bottom:8px">Currently</div>
+            <div style="font-weight:700">MCA Student, Lovely Professional University</div>
+            <div style="margin-top:14px;color:var(--muted);font-size:14px">Location: Noida, India</div>
+            <div style="margin-top:18px">
+              <a class="resume-btn" href="#projects">View My Work</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects">
+        <h2 style="margin-bottom:14px">Academic & Personal Projects</h2>
+        <div class="projects-grid">
+          <article class="project reveal">
+            <h3>Online Test Conducting Portal</h3>
+            <p class="muted">Developed a secure portal for managing online exams with student registration, grade tracking, and reporting using PHP, MySQL, and XAMPP.</p>
+            <div class="proj-tags">
+              <div class="tag">PHP</div>
+              <div class="tag">MySQL</div>
+              <div class="tag">Cloud</div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <h3>Data Governance & Security Dashboard</h3>
+            <p class="muted">Designed an interactive Tableau dashboard to monitor compliance, security policies, and governance metrics for better decision-making.</p>
+            <div class="proj-tags">
+              <div class="tag">Tableau</div>
+              <div class="tag">SQL</div>
+              <div class="tag">Excel</div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <h3>COVID-19 Clinical Trials EDA</h3>
+            <p class="muted">Performed data analysis and visualization of global COVID-19 clinical trials using Python libraries like Pandas, Matplotlib, and Seaborn.</p>
+            <div class="proj-tags">
+              <div class="tag">Python</div>
+              <div class="tag">Pandas</div>
+              <div class="tag">Matplotlib</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:40px">
+        <h2>About Me</h2>
+        <div class="about">
+          <div class="avatar">AS</div>
+          <div>
+            <p class="muted">I’m an enthusiastic MCA graduate eager to start my professional journey in IT. My areas of interest include Web Development, Data Analytics, and Cloud Technologies. I’m driven to learn, adapt, and grow as part of a dynamic team.</p>
+            <ul style="margin-top:12px;color:var(--muted)">
+              <li><strong>Education:</strong> MCA (2025) — Lovely Professional University</li>
+              <li><strong>Technical Skills:</strong> Java, PHP, Python, R, SQL, HTML, CSS, JS, React, Power BI, Tableau</li>
+              <li><strong>Internship:</strong> Business/Data Analyst Intern at Unified Mentor Pvt. Ltd (Aug–Nov 2025)</li>
+            </ul>
+            <div style="margin-top:12px">
+              <a class="resume-btn" id="resume" href="AKANKSHA_SINGH12.pdf" target="_blank">Download Resume (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:40px">
+        <h2>Contact</h2>
+        <div class="card" style="margin-top:12px">
+          <form onsubmit="handleContact(event)">
+            <input required name="name" placeholder="Your Name"/>
+            <input required name="email" placeholder="Your Email"/>
+            <textarea required name="message" placeholder="Message"></textarea>
+            <div style="display:flex;gap:12px;justify-content:flex-end">
+              <button class="btn-primary" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        <div>Made with ❤️ by Akanksha Singh • <span class="muted">© <span id="year"></span></span></div>
+        <div class="muted">LinkedIn: <a href="https://www.linkedin.com/in/akanksha-singh-38b197219">akanksha-singh-38b197219</a></div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.documentElement.style.scrollBehavior = 'smooth';
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{if(e.isIntersecting) e.target.classList.add('visible');});
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+    function handleContact(e){
+      e.preventDefault();
+      const f = e.target;
+      const name = encodeURIComponent(f.name.value.trim());
+      const email = encodeURIComponent(f.email.value.trim());
+      const msg = encodeURIComponent(f.message.value.trim());
+      const subject = encodeURIComponent('Portfolio contact from ' + (name||email));
+      const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${msg}`;
+      window.location.href = `mailto:office.singh02@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
